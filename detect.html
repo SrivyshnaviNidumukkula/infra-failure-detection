@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Infrastructure Failure Detection</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+
+<h1>Infrastructure Failure Detection System</h1>
+
+<!-- Infrastructure Selection -->
+<label>Select Infrastructure</label><br>
+
+<select id="type">
+<option value="Road">Road</option>
+<option value="Bridge">Bridge</option>
+<option value="Pipeline">Pipeline</option>
+</select>
+
+<br><br>
+
+<!-- Image Display -->
+<img id="infraImage" src="road.jpg" width="350">
+
+<br><br>
+
+<!-- Weather -->
+<label>Weather Condition</label><br>
+<select id="weather">
+<option value="sunny">Sunny</option>
+<option value="rainy">Rainy</option>
+<option value="flood">Flood</option>
+</select>
+
+<br><br>
+
+<!-- Humidity -->
+<label>Humidity (%)</label><br>
+<input type="number" id="humidity">
+
+<br><br>
+
+<!-- Material -->
+<label>Material</label><br>
+<select id="material">
+<option value="concrete">Concrete</option>
+<option value="asphalt">Asphalt</option>
+<option value="steel">Steel</option>
+</select>
+
+<br><br>
+
+<!-- Age -->
+<label>Age (Years)</label><br>
+<input type="number" id="age">
+
+<br><br>
+
+<!-- Location -->
+<label>Location</label><br>
+<input type="text" id="location" placeholder="Enter Location">
+
+<br><br>
+
+<button onclick="detect()">Check Risk</button>
+
+<h2 id="result"></h2>
+
+<div id="report"></div>
+
+<script src="script.js"></script>
+
+</div>
+</body>
+</html>
